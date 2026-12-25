@@ -1,25 +1,25 @@
-# 你好，这里是 不胶虑 · RollEase
+# Hi, welcome to RollEase (不胶虑)
 
 <p align="left">
-  <strong>简体中文</strong> | <a href="README_EN.md">English</a> ·
-  <a href="https://ceara-bz.github.io/RollEaseDesktop/">官网 / Website</a> ·
-  <a href="https://github.com/ceara-bz/RollEaseDesktop/releases/latest">最新下载 / Releases</a> ·
-  <a href="https://ceara-bz.github.io/RollEaseDesktop/privacy.html">隐私政策 / Privacy</a>
+  <strong>English</strong> | <a href="README_ZH.md">简体中文</a> ·
+  <a href="https://ceara-bz.github.io/RollEaseDesktop/">Website</a> ·
+  <a href="https://github.com/ceara-bz/RollEaseDesktop/releases/latest">Releases</a> ·
+  <a href="https://ceara-bz.github.io/RollEaseDesktop/privacy.html">Privacy Policy</a>
 </p>
 
-专注**胶片摄影工作流**的离线优先工具套件：从冰箱里的胶卷库存、装填开拍记录，到电脑端的底片翻拍去色罩与 EXIF/GPS 归档。
+An offline-first **analog film photography toolkit** — covering everything from fridge film inventory and frame-by-frame shooting logs to desktop negative conversion and EXIF/GPS archiving.
 
-## 主要项目
+## Projects
 
-- **📱 不胶虑 RollEase（Android）**
-  离线优先的胶卷库存管理与拍摄记录工具：库存合并、临期提醒、装填/开拍/回卷逐张记录、端侧实时测光表、离线胶卷盒识别、送冲费用与统计海报导出。
-- **🖥️ [RollEase Desktop（Windows）](https://github.com/ceara-bz/RollEaseDesktop)**
-  配套桌面端胶片相册与暗房工具：局域网扫码同步（Sync v4 双向合并）、WebDAV 同步、EXIF / GPS 批量原子写入、16-bit 线性彩负/黑白负去色罩暗房（支持主流相机 RAW）、整页底片对齐与接触印样导出。
+- **📱 RollEase · 不胶虑 (Android)**
+  Offline-first film stock inventory and shooting tracker: batch tracking, expiry reminders, load/shoot/rewind logs, on-device light meter, offline film-box recognition, lab cost tracking, and shareable summary posters.
+- **🖥️ [RollEase Desktop (Windows)](https://github.com/ceara-bz/RollEaseDesktop)**
+  Companion desktop film album and darkroom: peer-to-peer LAN QR sync (two-way Sync v4), WebDAV sync, atomic EXIF/GPS batch writing, 16-bit linear color/B&W negative inversion (with major camera RAW support), full-page contact sheet alignment, and contact sheet export.
 
-## 常用链接
+## Useful Links
 
-- 桌面端源码仓库：https://github.com/ceara-bz/RollEaseDesktop
-- 桌面端最新版本下载：https://github.com/ceara-bz/RollEaseDesktop/releases/latest
-- 官方网站与版本检查：https://ceara-bz.github.io/RollEaseDesktop/
-- 双语隐私政策：https://ceara-bz.github.io/RollEaseDesktop/privacy.html
-- 问题反馈与建议：https://github.com/ceara-bz/RollEaseDesktop/issues
+- Desktop repository: https://github.com/ceara-bz/RollEaseDesktop
+- Latest Windows release: https://github.com/ceara-bz/RollEaseDesktop/releases/latest
+- Website & update checker: https://ceara-bz.github.io/RollEaseDesktop/
+- Bilingual privacy policy: https://ceara-bz.github.io/RollEaseDesktop/privacy.html
+- Feedback & bug reports: https://github.com/ceara-bz/RollEaseDesktop/issues
